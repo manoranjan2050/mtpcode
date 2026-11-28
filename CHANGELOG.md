@@ -4,6 +4,11 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+## [2026-11-28] — DotGlow firmware 0.4.1
+
+### Fixed
+- Web flasher (`/flash/`): DotGlow firmware 0.4.1 (the app can load the clock settings again).
+
 ## [2026-11-26] — DotGlow firmware 0.4.0
 
 ### Changed

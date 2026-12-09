@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+## [2026-12-09] — DotGlow firmware 0.4.2
+
+### Changed
+- Web flasher (`/flash/`): DotGlow firmware 0.4.2 (a stopped stopwatch goes back to the clock after 30 seconds) and a
+  picture of the DotGlow V1 board.
+
 ## [2026-11-28] — DotGlow firmware 0.4.1
 
 ### Fixed

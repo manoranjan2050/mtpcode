@@ -4,6 +4,11 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+## [2026-12-11] — DotGlow firmware 0.4.6
+
+### Changed
+- Web flasher (`/flash/`): DotGlow firmware 0.4.6 (more tries for the clock's update check, and a network report when it fails).
+
 ## [2026-12-11] — DotGlow firmware 0.4.5
 
 ### Fixed

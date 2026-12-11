@@ -4,6 +4,11 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+## [2026-12-11] — DotGlow firmware 0.4.4
+
+### Changed
+- Web flasher (`/flash/`): DotGlow firmware 0.4.4 (a failed update check now says why).
+
 ## [2026-12-10] — DotGlow firmware 0.4.3
 
 ### Changed

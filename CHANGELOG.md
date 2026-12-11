@@ -4,6 +4,11 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+## [2026-12-11] — DotGlow firmware 0.4.5
+
+### Fixed
+- Web flasher (`/flash/`): DotGlow firmware 0.4.5 (fixes "Could not reach GitHub (connection refused)" when a clock checks for updates).
+
 ## [2026-12-11] — DotGlow firmware 0.4.4
 
 ### Changed

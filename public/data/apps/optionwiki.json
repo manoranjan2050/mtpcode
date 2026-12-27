@@ -1,0 +1,62 @@
+{
+  "slug": "optionwiki",
+  "name": "OptionWiki: Learn Options",
+  "tagline": "Free lessons on the stock market and options, in simple words",
+  "logo": "/assets/images/apps/optionwiki/logo.png",
+  "banner": "/assets/images/apps/optionwiki/banner.png",
+  "cardImage": "/assets/images/apps/optionwiki/card.png",
+  "gallery": [
+    "/assets/images/apps/optionwiki/screen-1.jpg",
+    "/assets/images/apps/optionwiki/screen-2.jpg",
+    "/assets/images/apps/optionwiki/screen-3.jpg",
+    "/assets/images/apps/optionwiki/screen-4.jpg",
+    "/assets/images/apps/optionwiki/screen-5.jpg",
+    "/assets/images/apps/optionwiki/screen-6.jpg"
+  ],
+  "description": "OptionWiki is a free learning app for people who want to understand the stock market and options trading from zero. It opens the OptionWiki.com course library: step-by-step modules with pictures and animated charts, a short quiz after every chapter, a wiki of 100+ trading terms, and calculators including a strategy payoff builder. Examples use the Indian market (Nifty, lot sizes, STT, F&O tax view). Progress is saved, and an optional free account syncs it across devices. OptionWiki is for education only — no tips, no advice, no ads — and is not registered with SEBI.",
+  "features": [
+    "Step-by-step modules from stock market basics to options, the Greeks, volatility, strategies and risk",
+    "Short chapters with pictures and animated charts",
+    "Quick quiz with explained answers at the end of every chapter",
+    "Wiki of 100+ trading terms with tap-to-see meanings inside lessons",
+    "Calculators, including a strategy payoff builder that draws profit and loss charts",
+    "Printable certificate when you finish a track",
+    "Progress saved on your device; optional free account to sync",
+    "Examples based on India: Nifty, Bank Nifty, lot sizes, STT and F&O tax view",
+    "Education only — no tips, no ads, not a SEBI registered adviser"
+  ],
+  "version": "1.0.0",
+  "platform": [
+    "Android",
+    "Web"
+  ],
+  "downloads": {
+    "apk": "coming-soon"
+  },
+  "links": {
+    "github": "",
+    "playstore": "coming-soon",
+    "website": "https://optionwiki.com",
+    "docs": ""
+  },
+  "legal": {
+    "privacy": "/legal/optionwiki/privacy.html",
+    "terms": "/legal/optionwiki/terms.html",
+    "disclaimer": "/legal/optionwiki/disclaimer.html",
+    "dataDeletion": "/legal/optionwiki/data-deletion.html",
+    "support": "/legal/optionwiki/support.html"
+  },
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "notes": [
+        "First release on Google Play",
+        "Courses, quizzes, 100+ term wiki and payoff calculators",
+        "Optional free account to sync progress"
+      ]
+    }
+  ],
+  "featured": true,
+  "category": "android"
+}

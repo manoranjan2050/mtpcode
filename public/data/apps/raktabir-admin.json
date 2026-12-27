@@ -21,9 +21,14 @@
     "Eligibility reminders (90 days men, 120 days women) and milestone badges",
     "Post camps, notices and community links for the donor app",
     "Offline first with Supabase cloud sync, zip backup and restore, PIN lock",
-    "English and Odia"
+    "English and Odia",
+    "Login with roles: Super admin (delete everything), Admin (add and edit), Volunteer (only add donors), View only",
+    "Camp-day mode, check-in by mobile number or QR, pre-donation screening with deferral",
+    "Duplicate finder, leaderboard and Hero Donor certificate, reports with WhatsApp summary and CSV export",
+    "Earlier donations before the app can be entered once, so certificates and badges show the real total",
+    "Reminder list with WhatsApp and SMS, audit log of every change, fingerprint lock, automatic safety copies"
   ],
-  "version": "1.3.4",
+  "version": "1.9.0",
   "platform": [
     "Android"
   ],
@@ -45,12 +50,108 @@
   },
   "changelog": [
     {
+      "version": "1.9.0",
+      "date": "2026-12-27",
+      "notes": [
+        "Donations made before the app: enter how many times a donor gave blood earlier (and the last date). Certificate, QR, badges, leaderboard and eligibility use the real total",
+        "Reports no longer count donors with earlier donations as first-timers",
+        "Totals are stored on the server and shown in the donor app and on the website"
+      ]
+    },
+    {
+      "version": "1.8.0",
+      "date": "2026-12-27",
+      "notes": [
+        "Four roles enforced by the server: Super admin (only role that can delete), Admin (add and edit), Volunteer (only add new donors), View only",
+        "Users and roles screen shows all four roles; admins get a simple Settings page with Backup"
+      ]
+    },
+    {
+      "version": "1.7.2",
+      "date": "2026-12-27",
+      "notes": [
+        "What's new screen in About: animated timeline of every version, with a NEW badge after each update"
+      ]
+    },
+    {
+      "version": "1.7.1",
+      "date": "2026-12-27",
+      "notes": [
+        "SMS button next to WhatsApp (donor profile thanks and reminder list) for donors without WhatsApp"
+      ]
+    },
+    {
+      "version": "1.7.0",
+      "date": "2026-12-27",
+      "notes": [
+        "No-photo filter in the Donors list",
+        "WhatsApp thanks message with the Play Store app link",
+        "Reminder list of donors who can donate again, one-tap WhatsApp",
+        "Update notice on the home screen when a newer version exists"
+      ]
+    },
+    {
+      "version": "1.6.1",
+      "date": "2026-12-27",
+      "notes": [
+        "Certificate button on every donor row: view, share as image or PDF again; pick which certificate for donors with several donations"
+      ]
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-12-15",
+      "notes": [
+        "Reports and export: per camp totals, first-time donors, blood-group bars, WhatsApp summary and Excel-friendly CSV",
+        "Odia spelling fixes and safer dialogs"
+      ]
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-11-25",
+      "notes": [
+        "Login for every volunteer; roles stored on the server",
+        "Users and roles screen: add user, change role, switch off, reset password",
+        "Audit log shows the real account name for every action"
+      ]
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-11-25",
+      "notes": [
+        "Camp-day mode, donor check-in by mobile or QR with eligibility warning",
+        "Pre-donation screening with deferral reason and re-check date",
+        "Duplicate detection and merge, leaderboard and Hero Donor certificate",
+        "Audit log, fingerprint unlock and automatic safety copies"
+      ]
+    },
+    {
       "version": "1.3.4",
       "date": "2026-11-25",
       "notes": [
         "Cloud sync across volunteer phones, camps and notices for the donor app",
         "Updated privacy policy and terms covering cloud sync",
         "Developer card with profile links"
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-11-25",
+      "notes": [
+        "Offline-first Supabase cloud sync with photos, shared signing secret and a public certificate verify page"
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-25",
+      "notes": [
+        "Signature pad, certificate colour themes including Tiranga, edit and delete donors, badge settings, About and legal pages"
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-11-25",
+      "notes": [
+        "First release: donor records, instant certificate and share image with signed QR, scan and verify, emergency finder, backup and restore, English and Odia"
       ]
     }
   ],

@@ -22,11 +22,13 @@
     "Get your donation certificates by mobile number (captcha protected)",
     "Share certificates as image or PDF in six colour themes including Tiranga",
     "QR code on every certificate so it can be verified",
+    "Add your own photo to your certificate, or see your camp photo after entering your certificate number",
+    "\"Who can donate blood?\" guide in English and Odia, and a share button",
     "See when you can donate again",
     "English and Odia (ଓଡ଼ିଆ)",
     "No ads, no account, no tracking"
   ],
-  "version": "1.2.3",
+  "version": "1.4.1",
   "platform": [
     "Android"
   ],
@@ -47,6 +49,31 @@
     "support": "/legal/kalinga-raktabir/support.html"
   },
   "changelog": [
+    {
+      "version": "1.4.1",
+      "date": "2026-12-17",
+      "notes": [
+        "Production release build"
+      ]
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-12-15",
+      "notes": [
+        "New \"Who can donate blood?\" guide in English and Odia",
+        "Share the app with friends and family",
+        "Clearer text for the certificate lookup and privacy; Odia spelling fixes"
+      ]
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-11-25",
+      "notes": [
+        "Add your own photo to your certificate and share it",
+        "Safer certificate lookup: mobile number plus certificate number or last donation date",
+        "Enter your certificate number to also see your camp photo"
+      ]
+    },
     {
       "version": "1.2.3",
       "date": "2026-11-25",

@@ -28,7 +28,7 @@
     "Earlier donations before the app can be entered once, so certificates and badges show the real total",
     "Reminder list with WhatsApp and SMS, audit log of every change, fingerprint lock, automatic safety copies"
   ],
-  "version": "1.9.0",
+  "version": "1.9.1",
   "platform": [
     "Android"
   ],
@@ -49,6 +49,14 @@
     "support": "/legal/raktabir-admin/support.html"
   },
   "changelog": [
+    {
+      "version": "1.9.1",
+      "date": "2026-12-28",
+      "notes": [
+        "Fixed: a fresh install now fills with the donor list after login (the first sync no longer finishes unseen)",
+        "Green note and live numbers while the first sync downloads the donors"
+      ]
+    },
     {
       "version": "1.9.0",
       "date": "2026-12-27",

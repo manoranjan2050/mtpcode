@@ -28,7 +28,7 @@
     "Earlier donations before the app can be entered once, so certificates and badges show the real total",
     "Reminder list with WhatsApp and SMS, audit log of every change, fingerprint lock, automatic safety copies"
   ],
-  "version": "1.9.1",
+  "version": "1.9.2",
   "platform": [
     "Android"
   ],
@@ -49,6 +49,14 @@
     "support": "/legal/raktabir-admin/support.html"
   },
   "changelog": [
+    {
+      "version": "1.9.2",
+      "date": "2026-12-29",
+      "notes": [
+        "Fixed: on a new phone only some donor photos showed; every sync now downloads all missing photos and retries failures",
+        "Sync message shows how many photos were downloaded and how many are still missing"
+      ]
+    },
     {
       "version": "1.9.1",
       "date": "2026-12-28",

@@ -32,6 +32,12 @@
     "Works fully offline — all data stays on your device",
     "Light and dark themes, with six colour palettes to choose from"
   ],
+  "video": {
+    "url": "https://www.youtube.com/watch?v=k0rZC4zb8c0",
+    "title": "Calc2Pay in 34 seconds",
+    "thumbnail": "/assets/images/apps/calc2pay/video-thumb.jpg",
+    "wide": true
+  },
   "version": "1.3.1",
   "platform": [
     "Android"

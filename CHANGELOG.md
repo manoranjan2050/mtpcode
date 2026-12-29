@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+## [2026-12-29] — Calc2Pay demo video
+
+### Added
+- Calc2Pay page: "Watch the demo" card with the new video.
+- App detail pages: `video.wide` sizes the card for 16:9 videos; vertical ones are unchanged.
+
 ## [2026-12-29] — Calc2Pay 1.3.1
 
 ### Changed

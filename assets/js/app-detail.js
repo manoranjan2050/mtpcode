@@ -94,14 +94,16 @@ function linkButtons(links = {}, appName = 'This app', { isAndroid = false } = {
   return parts.join('');
 }
 
-// Optional app.video: { url, title, thumbnail }. A click-to-open card with a local thumbnail: nothing is loaded from YouTube until clicked.
+// Optional app.video: { url, title, thumbnail, wide }. A click-to-open card with a local thumbnail: nothing is loaded from YouTube until clicked.
+// `wide` marks a 16:9 video; without it the card is sized for a vertical Short.
 function videoCard(video, appName = 'This app') {
   if (!video?.url || !video?.thumbnail) return '';
+  const [maxWidth, width, height] = video.wide ? ['max-w-2xl', 1280, 720] : ['max-w-[260px]', 540, 960];
   return `
           <h2 class="mt-10 font-display text-2xl font-bold text-dark-900 dark:text-white">Watch the demo</h2>
           <a href="${esc(video.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(video.title || `${appName} demo on YouTube`)}"
-            class="group relative mt-4 block w-full max-w-[260px] overflow-hidden rounded-2xl shadow-glass ring-1 ring-dark-900/10 dark:ring-white/10">
-            <img src="${esc(video.thumbnail)}" alt="${esc(`${appName} demo video thumbnail`)}" loading="lazy" width="540" height="960" class="block h-auto w-full transition duration-300 group-hover:scale-[1.03]" />
+            class="group relative mt-4 block w-full ${maxWidth} overflow-hidden rounded-2xl shadow-glass ring-1 ring-dark-900/10 dark:ring-white/10">
+            <img src="${esc(video.thumbnail)}" alt="${esc(`${appName} demo video thumbnail`)}" loading="lazy" width="${width}" height="${height}" class="block h-auto w-full transition duration-300 group-hover:scale-[1.03]" />
             <span class="absolute inset-0 flex items-center justify-center bg-black/10 transition group-hover:bg-black/20">
               <span class="flex h-16 w-16 items-center justify-center rounded-full bg-red-600 text-white shadow-lg ring-4 ring-white/70"><i data-lucide="play" class="h-7 w-7"></i></span>
             </span>

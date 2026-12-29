@@ -135,21 +135,21 @@
     "kind": "app",
     "type": "apk",
     "logo": "/assets/images/apps/calc2pay/logo.png",
-    "version": "1.0.0",
+    "version": "1.3.1",
     "platform": "Android 8.0+",
     "size": "Play Store",
-    "date": "2026-08-08",
+    "date": "2026-12-28",
     "url": "coming-soon",
     "appLink": "/apps/calc2pay.html",
     "notes": [
-      "Redesigned app icon, feature graphic, and Play Store screenshots",
-      "Fixed dashboard/reports layout overflow on real phone widths",
-      "Receipt Message (Pro) supports a full custom message",
+      "15 ready discount rates, and your own editable Discount, GST and Tax lists",
+      "New colourful design",
+      "Restore brings back your settings and bill numbering",
       "Calc2Pay Pro (one-time Play Billing) + optional Google Drive backup",
       "Billing calculator, Bill Builder, UPI QR, products, history, reports, thermal print"
     ],
     "cta": "play",
-    "playstore": "coming-soon"
+    "playstore": "https://play.google.com/store/apps/details?id=in.mtpcode.calc2pay"
   },
   {
     "id": "thermaldesk-apk",

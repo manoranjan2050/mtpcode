@@ -8,11 +8,17 @@
   "gallery": [
     "/assets/images/apps/calc2pay/screen-1.png",
     "/assets/images/apps/calc2pay/screen-2.png",
-    "/assets/images/apps/calc2pay/screen-3.png"
+    "/assets/images/apps/calc2pay/screen-3.png",
+    "/assets/images/apps/calc2pay/screen-4.png",
+    "/assets/images/apps/calc2pay/screen-5.png",
+    "/assets/images/apps/calc2pay/screen-6.png",
+    "/assets/images/apps/calc2pay/screen-7.png",
+    "/assets/images/apps/calc2pay/screen-8.png"
   ],
   "description": "Calc2Pay is a professional billing calculator for small businesses — grocery shops, medical shops, tea stalls, restaurants, and more. Calculate the bill with built-in GST/discount/tax, then generate a payment QR encoded with the shopkeeper's own UPI ID. The customer scans and pays directly through their own UPI app — Calc2Pay never processes or touches the payment itself.",
   "features": [
     "Smart calculator with GST, discount, tax and round-off built in",
+    "15 ready discount rates, and your own editable Discount, GST and Tax lists",
     "Bill Builder: itemized line items with quantity, unit and price",
     "Instant UPI payment QR generation from your own Payment ID",
     "Shop Profile, Products catalogue with barcode scan/generate",
@@ -26,7 +32,7 @@
     "Works fully offline — all data stays on your device",
     "Light and dark themes, with six colour palettes to choose from"
   ],
-  "version": "1.2.0",
+  "version": "1.3.1",
   "platform": [
     "Android"
   ],
@@ -48,6 +54,17 @@
     "support": "/legal/calc2pay/support.html"
   },
   "changelog": [
+    {
+      "version": "1.3.1",
+      "date": "2026-12-28",
+      "notes": [
+        "15 ready discount rates, from 5% to 40%",
+        "Add, remove or reset your own Discount, GST and Tax rates",
+        "New colourful design for the dashboard, calculator and Settings",
+        "Restore now brings back your settings and bill numbering",
+        "Fixed the rate sheet on small screens, comma decimals and messages that never closed"
+      ]
+    },
     {
       "version": "1.2.0",
       "date": "2026-11-05",

@@ -4,6 +4,12 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+## [2026-12-29] — Calc2Pay 1.3.1
+
+### Changed
+- Calc2Pay page: version 1.3.1, changelog, custom-rates feature, eight new screenshots and new banner.
+- Downloads page: Calc2Pay version and notes updated, and the Play Store link now points to the live listing (was "coming soon").
+
 ## [2026-12-11] — DotGlow firmware 0.4.6
 
 ### Changed

@@ -15,7 +15,7 @@
     "/assets/images/apps/openrestopro-erp/screen-7.jpg",
     "/assets/images/apps/openrestopro-erp/screen-8.jpg"
   ],
-  "description": "OpenRestoPro ERP is the Android app for the open-source OpenRestoPro ERP website: a complete billing and back-office system for restaurants, cake shops, sweet shops, cafés, hotels and fast-food counters. The app connects to your own OpenRestoPro ERP server, so your business data stays on your server. Take counter, takeaway, dine-in (with KOT), delivery and advance/custom orders, pick cake sizes in kg or pound, add GST or simple bills, print on a Bluetooth thermal printer and share the bill on WhatsApp. Track expenses and vendor khata, mark staff attendance and get salary worked out automatically, and see your profit in dashboards, a master ledger and PDF/Excel reports. Owner, manager and cashier logins. Free with a small banner ad; a one-time Pro purchase removes ads.",
+  "description": "OpenRestoPro ERP is the Android app for the open-source OpenRestoPro ERP website: a complete billing and back-office system for restaurants, cake shops, sweet shops, cafés, hotels and fast-food counters. The app connects to your own OpenRestoPro ERP server, so your business data stays on your server. Take counter, takeaway, dine-in (with KOT), delivery and advance/custom orders, pick cake sizes in kg or pound, add GST or simple bills, print on a Bluetooth thermal printer and share the bill on WhatsApp. Keep a customer khata with due dates and WhatsApp or SMS reminders. Scan a paper bill and save it, with the total and date read for you. Track expenses and vendor khata, mark staff attendance and get salary worked out automatically, and see your profit in dashboards, a master ledger and PDF/Excel reports. Owner, manager and cashier logins. Free with a small banner ad; a one-time Pro purchase removes ads.",
   "features": [
     "Fast counter billing (POS): counter, takeaway, dine-in with KOT, delivery and advance / custom orders",
     "Cake sizes in kg or pound, custom items for special orders with advance paid and balance due",
@@ -23,14 +23,17 @@
     "Print receipts and kitchen tickets on a Bluetooth thermal printer (58 / 80 mm), share bills as PDF or link on WhatsApp",
     "Dashboard with today's collection, month sales, expenses, profit and dues",
     "Day-end, item-wise sales, sales by hour, GST summary, monthly / yearly reports — PDF and Excel",
+    "Customer khata: credit and payments, due dates, WhatsApp and SMS reminders, PDF statement and a private web page for each customer",
+    "Scan and save a bill: the page is straightened, and the total and date are filled in for you to check",
     "Expenses with bill photos and vendor khata with running balance",
-    "Staff attendance in one tap with automatic salary, advances, bonus and deductions",
+    "Revenue log with graphs, payment pie chart and growth — PDF and Excel",
+    "Staff attendance with a calendar of missed days, and automatic salary, advances, bonus and deductions",
     "Master ledger with cash, bank / UPI and online balances",
     "Owner, manager and cashier roles — cashiers only see the counter",
     "Works with your own self-hosted OpenRestoPro ERP website (open source, MIT licence)",
     "Free with a small banner ad — one-time Pro purchase removes ads (no subscription)"
   ],
-  "version": "2.1.2",
+  "version": "2.3.1",
   "platform": [
     "Android"
   ],
@@ -39,7 +42,7 @@
   },
   "links": {
     "github": "https://github.com/manoranjan2050/RestoPro-ERP-Web",
-    "playstore": "coming-soon",
+    "playstore": "https://play.google.com/store/apps/details?id=in.mtpcode.restoproerp",
     "website": "https://mtpcode.com/apps/openrestopro-erp.html",
     "docs": ""
   },
@@ -49,6 +52,25 @@
     "dataDeletion": "/legal/openrestopro-erp/data-deletion.html"
   },
   "changelog": [
+    {
+      "version": "2.3.1",
+      "date": "2026-12-29",
+      "notes": [
+        "Scan and save a bill: the total and date are filled in for you to check",
+        "Edit button on your entries: khata, vendor payments, salary and advance, sales and expenses",
+        "Delete vendors, staff and empty khata customers (owner only)",
+        "Fixed: staff page error in a month without attendance"
+      ]
+    },
+    {
+      "version": "2.2.0",
+      "date": "2026-12-28",
+      "notes": [
+        "Customer khata with WhatsApp and SMS reminders",
+        "Revenue log with graphs, pie chart, PDF and Excel",
+        "Attendance calendar: find missed days and fill or correct them"
+      ]
+    },
     {
       "version": "2.1.2",
       "date": "2026-11-14",

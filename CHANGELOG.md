@@ -4,6 +4,13 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+## [2026-12-30] — OpenRestoPro ERP is on Google Play
+
+### Changed
+- OpenRestoPro ERP page: live Play Store link (was "coming soon"), version 2.3.1, changelog, khata / revenue / bill scan features.
+- Downloads page: OpenRestoPro ERP added with its Play Store link.
+- OpenRestoPro ERP privacy policy: bill scanning (ML Kit on the phone).
+
 ## [2026-12-29] — Calc2Pay demo video
 
 ### Added

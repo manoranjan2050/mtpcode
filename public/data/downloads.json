@@ -1,5 +1,26 @@
 [
   {
+    "id": "openrestopro-erp-apk",
+    "name": "OpenRestoPro ERP – Billing POS",
+    "kind": "app",
+    "type": "apk",
+    "logo": "/assets/images/apps/openrestopro-erp/logo.png",
+    "version": "2.3.1",
+    "platform": "Android 8.0+",
+    "size": "Play Store",
+    "date": "2026-12-29",
+    "url": "coming-soon",
+    "appLink": "/apps/openrestopro-erp.html",
+    "notes": [
+      "Billing, orders and accounts for restaurants, cake shops and cafés",
+      "Customer khata with WhatsApp and SMS reminders",
+      "Scan and save bills, staff attendance and salary, reports in PDF and Excel",
+      "Connects to your own open-source OpenRestoPro ERP website"
+    ],
+    "cta": "play",
+    "playstore": "https://play.google.com/store/apps/details?id=in.mtpcode.restoproerp"
+  },
+  {
     "id": "kalinga-raktabir-apk",
     "name": "Kalinga Raktabir",
     "kind": "app",
